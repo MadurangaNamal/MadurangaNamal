@@ -1,7 +1,7 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c3e50,50:34495e,100:0828FA&height=110&section=header&text=Maduranga%20Wimalarathne&fontSize=20&fontColor=ecf0f1&animation=twinkling&fontAlignY=35&textPosition=95&desc=Software%20Engineer%20·%20Full-stack%20Developer&descSize=10&descAlignY=55&descColor=bdc3c7&descPosition=95"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:2c3e50,50:34495e,100:0828FA&height=60&section=header&text=Maduranga%20Wimalarathne&fontSize=20&fontColor=ecf0f1&animation=twinkling&fontAlignY=30&textPosition=95&desc=Software%20Engineer%20·%20Full-stack%20Developer&descSize=11&descAlignY=60&descColor=000000&descPosition=95"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Source+Code+Pro&weight=600&size=20&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Hi+there!+👋;Thanks+for+stopping+by;Welcome+to+my+GitHub+Profile" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.vercel.app?font=Source+Code+Pro&weight=600&size=20&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Hi+there!+👋;Thanks+for+stopping+by;Welcome+to+my+GitHub+Profile" alt="Typing SVG"/>
 
 <p><strong>Building scalable web applications</strong> with a focus on <strong>.NET</strong>, modern <strong>JavaScript</strong>, and cloud-ready architectures.</p>
 <p>
