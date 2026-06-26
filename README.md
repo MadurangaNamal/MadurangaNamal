@@ -1,21 +1,15 @@
 <div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c3e50,50:34495e,100:0828FA&height=110&section=header&text=Maduranga%20Wimalarathne&fontSize=20&fontColor=ecf0f1&animation=twinkling&fontAlignY=35&textPosition=95&desc=Software%20Engineer%20·%20Full-stack%20Developer&descSize=10&descAlignY=55&descColor=bdc3c7&descPosition=95"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c3e50,50:34495e,100:0828FA&height=140&section=header&text=Maduranga%20Wimalarathne&fontSize=36&fontColor=ecf0f1&animation=twinkling&fontAlignY=36"/>
-
-<h3>Software Engineer · Full-Stack Developer</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Source+Code+Pro&weight=600&size=20&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Hi+there!+👋;Thanks+for+stopping+by;Welcome+to+my+GitHub+Profile" alt="Typing SVG"/>
 
 <p><strong>Building scalable web applications</strong> with a focus on <strong>.NET</strong>, modern <strong>JavaScript</strong>, and cloud-ready architectures.</p>
-
 <p>
-  <a href="https://linkedin.com/in/maduranga-wimalarathne"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/MadurangaNamal"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://linkedin.com/in/maduranga-wimalarathne"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" 
+  alt="LinkedIn"/></a>
   <a href="https://bitbucket.org/maduranga_namal/"><img src="https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white" alt="Bitbucket"/></a>
 </p>
-
-<img src="https://readme-typing-svg.demolab.com?font=Source+Code+Pro&weight=600&size=20&duration=3000&pause=1000&color=82AAFF&center=true&vCenter=true&width=600&lines=From+architecture+to+deployment;Turning+complexity+into+clean+solutions" alt="Typing SVG"/>
-
 </div>
-
 
 ## About
 
@@ -37,7 +31,7 @@ Outside of code, I follow **tech and engineering reads**, enjoy **great food** (
 **Frameworks & runtimes**
 
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React.js](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -60,12 +54,12 @@ Outside of code, I follow **tech and engineering reads**, enjoy **great food** (
 
 ## Beyond the Keyboard
 
-| | |
-|:---|:---|
+|                        |                                                              |
+| :--------------------- | :----------------------------------------------------------- |
 | 🚗 **Asphalt & Chrome** | Chasing curves, clean designs, and that perfect engine note. |
-| 🌶️ **Fire & Flavor** | If it doesn't burn a little, is it even worth eating? |
-| 🎵 **Frequency** | From 3am lo-fi to full-volume chaos — mood dependent. |
-| 🧠 **Endless Beta** | Always a new concept to learn, a new skill to ship. |
+| 🌶️ **Fire & Flavor**    | If it doesn't burn a little, is it even worth eating?        |
+| 🎵 **Frequency**        | From 3am lo-fi to full-volume chaos — mood dependent.        |
+| 🧠 **Endless Beta**     | Always a new concept to learn, a new skill to ship.          |
 
 
 ## Snapshot in code
