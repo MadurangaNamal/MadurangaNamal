@@ -3,7 +3,7 @@
 
 <img src="https://readme-typing-svg.vercel.app?font=Source+Code+Pro&weight=600&size=20&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Hi+there!+👋;Thanks+for+stopping+by;Welcome+to+my+GitHub+Profile" alt="Typing SVG"/>
 
-<p><strong>Building scalable web applications</strong> with a focus on <strong>.NET</strong>, modern <strong>JavaScript</strong>, and cloud-ready architectures.</p>
+<p><strong>Building scalable web applications</strong> with a focus on <strong>C# .NET</strong>, modern <strong>JavaScript</strong>, and cloud-ready architectures.</p>
 <p>
   <a href="https://linkedin.com/in/maduranga-wimalarathne"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" 
   alt="LinkedIn"/></a>
@@ -31,8 +31,8 @@ Outside of code, I follow **tech and engineering reads**, enjoy **great food** (
 **Frameworks & runtimes**
 
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![React.js](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
+![React.js](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
@@ -62,8 +62,6 @@ Outside of code, I follow **tech and engineering reads**, enjoy **great food** (
 | 🧠 **Endless Beta**     | Always a new concept to learn, a new skill to ship.          |
 
 
-## Snapshot in code
-
 ```csharp
 public sealed class OutsideOffice
 {
@@ -77,7 +75,12 @@ public sealed class OutsideOffice
 }
 ```
 
+<div align="right">
+  <div style="width: 81px; text-align: center;">
+    <img src="./assets/qrcode_portfolio.png" alt="Scan to open portfolio" width="81"/>
+    <p>Scan me 👆</p>
+  </div>
+</div>
 <div align="center">
-<img src="./assets/qrcode_portfolio.png" alt="Scan to open portfolio" width="128"/>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0828FA,50:34495e,100:2c3e50&height=90&section=footer"/>
 </div>
