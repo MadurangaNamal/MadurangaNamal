@@ -16,7 +16,7 @@
 
 ## About
 
-Hey! I'm a simple person who enjoys learning, building things, and keeping life uncomplicated. I like solving problems and building software applications with clean, maintainable code. I mainly work with web applications focusing on everything from REST APIs to full-stack development.
+I'm a simple person who enjoys learning, building things, and keeping life uncomplicated. I like solving problems and building software applications with clean, maintainable code. I mainly work with web applications focusing on everything from REST APIs to full-stack development.
 
 I also value peace and quiet, enjoy my own company, and believe in continuous learning both in tech and in life.
 
