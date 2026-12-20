@@ -8,12 +8,15 @@
   <a href="https://linkedin.com/in/maduranga-wimalarathne"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" 
   alt="LinkedIn"/></a>
   <a href="https://bitbucket.org/maduranga_namal/"><img src="https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white" alt="Bitbucket"/></a>
+  <a href="https://substack.com/@maduranganw">
+    <img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"/>
+  </a>
 </p>
 </div>
 
 ## About
 
-Hey! I'm a simple person who enjoys learning, building things, and keeping life uncomplicated. I'm a **software developer** who likes solving problems and building web applications with clean, maintainable code. I mainly work with **C# .NET and JS** focusing on everything from REST APIs to full-stack development.
+Hey! I'm a simple person who enjoys learning, building things, and keeping life uncomplicated. I like solving problems and building software applications with clean, maintainable code. I mainly work with web applications focusing on everything from REST APIs to full-stack development.
 
 I also value peace and quiet, enjoy my own company, and believe in continuous learning both in tech and in life.
 
