@@ -1,9 +1,9 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:2c3e50,50:34495e,100:0828FA&height=60&section=header&text=Maduranga%20Wimalarathne&fontSize=20&fontColor=ecf0f1&animation=twinkling&fontAlignY=30&textPosition=95&desc=Software%20Engineer%20·%20Full-stack%20Developer&descSize=11&descAlignY=60&descColor=000000&descPosition=95"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:2c3e50,50:34495e,100:0828FA&height=60&section=header&text=Maduranga%20Wimalarathne&fontSize=20&fontColor=ecf0f1&animation=twinkling&fontAlignY=40&textPosition=50&desc=Software%20Engineer%20·%20Full-stack%20Developer&descSize=11&descAlignY=65&descColor=000000&descPosition=50"/>
 
 <img src="https://readme-typing-svg.vercel.app?font=Source+Code+Pro&weight=600&size=20&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Hi+there!+👋;Thanks+for+stopping+by;Welcome+to+my+GitHub+Profile" alt="Typing SVG"/>
 
-<p><strong>Building scalable web applications</strong> with a focus on <strong>C# .NET</strong>, modern <strong>JavaScript</strong>, and cloud-ready architectures.</p>
+<p>Building web applications with a focus on C# .NET, modern JavaScript, and cloud-ready architectures.</p>
 <p>
   <a href="https://linkedin.com/in/maduranga-wimalarathne"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" 
   alt="LinkedIn"/></a>
@@ -13,11 +13,9 @@
 
 ## About
 
-I'm a **software engineer** who enjoys turning complex problems into clear, maintainable systems. I spend most of my time on **web applications**, **RESTful APIs**, and full-stack delivery—from design discussions to production deployments.
+Hey! I'm a simple person who enjoys learning, building things, and keeping life uncomplicated. I'm a **software developer** who likes solving problems and building web applications with clean, maintainable code. I mainly work with **C# .NET and JS** focusing on everything from REST APIs to full-stack development.
 
-Outside of code, I follow **tech and engineering reads**, enjoy **great food** (especially bold, spicy flavors), and unwind with **music**, **travel**, and **anything on two or four wheels**.
-
-
+I also value peace and quiet, enjoy my own company, and believe in continuous learning both in tech and in life.
 
 ## Tech stack
 
@@ -54,26 +52,15 @@ Outside of code, I follow **tech and engineering reads**, enjoy **great food** (
 
 ## Beyond the Keyboard
 
-|                        |                                                              |
-| :--------------------- | :----------------------------------------------------------- |
-| 🚗 **Asphalt & Chrome** | Chasing curves, clean designs, and that perfect engine note. |
-| 🌶️ **Fire & Flavor**    | If it doesn't burn a little, is it even worth eating?        |
-| 🎵 **Frequency**        | From 3am lo-fi to full-volume chaos — mood dependent.        |
-| 🧠 **Endless Beta**     | Always a new concept to learn, a new skill to ship.          |
+|                            |                                                                    |
+| -------------------------- | ------------------------------------------------------------------ |
+| 🧘 **Inner Peace**         | Enjoy quiet time, solitude, and personal reflection.               |
+| 🧠 **Continuous Learning** | Interested in technology, new concepts, and developing new skills. |
+| 🎵 **Music**               | Listen to a variety of music depending on the mood.                 |
+| 🚗 **Automobiles**         | Interested in cars, scenic drives, and exploring new routes.       |
+| 🌶️ **Food**               | Enjoy trying spicy food and exploring different cuisines.          |
+|                            |                                                                    |
 
-
-```csharp
-public sealed class OutsideOffice
-{
-    public string[] Hobbies { get; } = new[]
-    {
-        "Movies & well-crafted TV series",
-        "Refactoring with purpose",
-        "Scenic rides & new routes",
-        "Reading: articles, tutorials, blogs, and source"
-    };
-}
-```
 
 <div align="right">
   <div style="width: 81px; text-align: center;">
